@@ -1,0 +1,78 @@
+title: "PyTorch Essentials — From Tensors to Multi-GPU"
+description: "The complete PyTorch knowledge base: tensors, autograd, neural networks, CNNs, LLMs, and distributed training. Code-first, PhD-level depth."
+baseurl: "/pytorch-essentials"
+url: "https://karam-nus.github.io"
+
+markdown: kramdown
+highlighter: rouge
+
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: "highlight"
+    span:
+      line_numbers: false
+    block:
+      line_numbers: true
+
+plugins:
+  - jekyll-relative-links
+
+relative_links:
+  enabled: true
+  collections: false
+
+include:
+  - README.md
+
+navigation:
+  - title: "Home"
+    url: "/"
+  - title: "01 — Tensors"
+    url: "/01_tensors"
+  - title: "02 — Autograd"
+    url: "/02_autograd"
+  - title: "03 — nn.Module & Building Blocks"
+    url: "/03_nn_module"
+  - title: "04 — Data Loading & Preprocessing"
+    url: "/04_data_loading"
+  - title: "05 — Training Loop Anatomy"
+    url: "/05_training_loop"
+  - title: "06 — Optimizers & Schedulers"
+    url: "/06_optimizers_schedulers"
+  - title: "07 — Loss Functions"
+    url: "/07_loss_functions"
+  - title: "08 — CNNs in PyTorch"
+    url: "/08_cnns"
+  - title: "09 — RNNs, LSTMs & Sequence Models"
+    url: "/09_rnns_lstms"
+  - title: "10 — Transformers from Scratch"
+    url: "/10_transformers"
+  - title: "11 — Transfer Learning & Pretrained Models"
+    url: "/11_transfer_learning"
+  - title: "12 — Mixed Precision & AMP"
+    url: "/12_mixed_precision"
+  - title: "13 — Memory Management & Profiling"
+    url: "/13_memory_profiling"
+  - title: "14 — Custom CUDA Extensions"
+    url: "/14_cuda_extensions"
+  - title: "15 — torchscript & torch.compile"
+    url: "/15_torch_compile"
+  - title: "16 — Multi-GPU Training & Inference"
+    url: "/16_multi_gpu"
+  - title: "17 — Debugging & Reproducibility"
+    url: "/17_debugging"
+  - title: "18 — Production Deployment"
+    url: "/18_deployment"
+  - title: "Appendix A — PyTorch Internals"
+    url: "/appendix_a_internals"
+  - title: "Appendix B — Common Pitfalls"
+    url: "/appendix_b_pitfalls"
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
