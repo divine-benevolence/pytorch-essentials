@@ -1,7 +1,7 @@
 title: "PyTorch Essentials — From Tensors to Multi-GPU"
 description: "The complete PyTorch knowledge base: tensors, autograd, neural networks, CNNs, LLMs, and distributed training. Code-first, PhD-level depth."
 baseurl: "/pytorch-essentials"
-url: "https://karam-nus.github.io"
+url: "https://divine-benevolence.github.io"
 
 markdown: kramdown
 highlighter: rouge
