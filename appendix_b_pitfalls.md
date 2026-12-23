@@ -1,59 +1,64 @@
 ---
-title: "Appendix B — Common Pitfalls"
+title: Thirty traps
+dek: Every one of these has cost somebody a day. Look up what you see, not what you think it is.
+quiz:
+  - q: "Which of these traps give an error message?"
+    a: "About a third. The rest run through and give a number, and that is what makes them expensive."
+ten: |
+  Everyone who learns to ski falls. The people who teach it know the ten places where everybody falls, and put up a sign there.
+
+  This page is a wall full of such signs. You do not have to learn them. Just remember that they hang here, for the day you sit in the snow and wonder why.
+try: "Think of a mistake you have made more than twice. Write a sign for it, with a few words and a drawing, and put it where it happens."
+src: [recipe, torch-faq, howto-bugs, torch-repro, torch-ddp-notes]
 ---
+<div class="lab" data-lab="which"></div>
 
-[← Back to Table of Contents](./README.md)
+## The loss does not go down
 
-# Appendix B — Common Pitfalls
+1. **Two softmaxes.** Your net ends with one and `cross_entropy` does another. Give it raw scores.
+2. **No `zero_grad`.** You steer with the sum of all past rounds.
+3. **Layers in a Python list.** The optimizer does not know them. `nn.ModuleList`.
+4. **The optimizer was made before** you replaced the last layer. It still turns the old one.
+5. **`[64]` minus `[64, 1]`** gives a table of 64 by 64, and a loss that means nothing.
+6. **`reshape` where `permute` was meant.** The shapes are right and the pictures are noise.
+7. **A `detach`, `argmax`, `round` or `.item()` in the middle.** Nothing passes back through it.
+8. **The learning rate** is wrong by a factor of a hundred. Always possible.
 
-> *"Every PyTorch practitioner hits these. Here they are, collected, so you don't have to learn the hard way."*
+## The result is worse than it should be
 
-## Topics to Cover
+9. **`eval()` is missing** in the test. Dropout is still rolling dice.
+10. **`train()` is missing** afterwards. The rest of the training runs without dropout.
+11. **The test set was mixed in**: the same person in both halves, or a scaling computed over everything.
+12. **Another preparation** in training than in use: RGB and BGR, 0 to 1 and 0 to 255.
+13. **The loader does not shuffle.** All cats come first, then all dogs.
+14. **`strict=False` hid** that half of the weights did not load.
+15. **`batch_first`** was forgotten, and the net reads across your sentences.
+16. **You kept the last round,** not the best.
 
-### Tensor Pitfalls
-1. In-place operations breaking autograd
-2. Views sharing storage unexpectedly
-3. `.item()` in training loops (GPU sync)
-4. Forgetting `.contiguous()` before `.view()`
-5. Default dtype surprises (Python float → float32)
+## `nan`
 
-### Training Pitfalls
-6. Forgetting `model.eval()` during validation
-7. Forgetting `optimizer.zero_grad()`
-8. BatchNorm with batch_size=1
-9. Gradient accumulation with wrong loss scaling
-10. Learning rate too high with mixed precision
+17. **`log(0)`, `0/0`, `sqrt` at zero** on the way back. Make the input safe first, then compute.
+18. **All labels in a batch are `-100`.** The average of nothing.
+19. **float16 without a scaler,** or clipping before `unscale_`.
 
-### Memory Pitfalls
-11. Storing loss tensor instead of `.item()` → graph retention
-12. Growing list of tensors (Python reference keeps GPU memory)
-13. DataLoader with `num_workers > 0` on macOS (fork issues)
-14. `pin_memory` on machines without CUDA
-15. Not using `non_blocking=True` with pinned memory
+## The memory is full
 
-### Distributed Pitfalls
-16. All processes must call collective ops (deadlock if not)
-17. Different batch sizes across ranks → gradient mismatch
-18. Forgetting `DistributedSampler` → duplicate data
-19. Logging from all ranks instead of rank 0 only
-20. Saving checkpoint from all ranks instead of rank 0
+20. **`total += loss`** keeps every tape. `total += loss.detach()`.
+21. **No `no_grad`** in the test.
+22. **A list of outputs** that stays on the card. `.cpu()` first.
+23. **A small slice** that holds on to a huge tensor. `clone()`.
 
-### Model Pitfalls
-21. Using Python lists instead of `nn.ModuleList`
-22. Weight sharing gone wrong with `.to(device)`
-23. Dropout active during inference
-24. Wrong dimension in `CrossEntropyLoss`
-25. Transposing Q/K wrong in attention
+## It is slow
 
-### Performance Pitfalls
-26. CPU-GPU sync from print/log in hot loop
-27. Small batch sizes underutilizing Tensor Cores
-28. `torch.compile` recompilation from shape changes
-29. `cudnn.benchmark = True` with variable input sizes
-30. Not using Flash Attention when available
+24. **`.item()` or `print`** in every step. The card has to stop each time.
+25. **`num_workers=0`,** and the pictures are opened one after the other.
+26. **It compiles again and again,** because a shape or a number changes.
+27. **Your clock lies.** Without `synchronize` you measure giving orders.
 
----
+## With several cards
 
-*Status: PLANNED — Content to be completed*
+28. **No `DistributedSampler`.** All compute the same thing.
+29. **One process does something that the others do not.** Everyone waits.
+30. **Everyone saves to the same file.** Only number 0 should.
 
-[← Previous: Appendix A — Internals](./appendix_a_internals.md)
+Want to practise? [Twelve of them are programs](17_debugging.md#twelve-bugs) in which you look for the bad line.

@@ -1,0 +1,45 @@
+- part: Start here
+  line: 0
+  pages:
+    - { title: Home, url: / }
+    - { title: The Big Picture, url: /big_picture }
+    - { title: The Op Wall, url: /ops }
+- part: Record and play
+  line: 1
+  pages:
+    - { n: 1, title: Tensors, url: /01_tensors, tease: "One row of numbers, and a note that says how to read it." }
+    - { n: 2, title: "Autograd, the tape", url: /02_autograd, tease: "It records what you compute and plays it backwards." }
+    - { n: 3, title: Modules, url: /03_nn_module, tease: "A box that knows which numbers belong to it." }
+    - { n: 4, title: Feeding it, url: /04_data_loading, tease: "Batches, helpers, and a card that never waits." }
+    - { n: 5, title: The loop, url: /05_training_loop, tease: "Five lines in the right order." }
+    - { n: 6, title: Losses, url: /07_loss_functions, tease: "One number that says how wrong it was." }
+    - { n: 7, title: Optimizers, url: /06_optimizers_schedulers, tease: "How far to go, and in which direction." }
+    - { n: 8, title: Debugging, url: /17_debugging, tease: "Twelve programs that run and are wrong." }
+- part: Known tunes
+  line: 2
+  pages:
+    - { n: 9, title: Pictures, url: /08_cnns, tease: "One small pattern that looks everywhere." }
+    - { n: 10, title: Sequences, url: /09_rnns_lstms, tease: "Read one thing after the other, and keep a note." }
+    - { n: 11, title: Transformers, url: /10_transformers, tease: "Every word asks all the others." }
+    - { n: 12, title: Starting from a trained net, url: /11_transfer_learning, tease: "Keep what it knows, change the end." }
+- part: Faster
+  line: 3
+  pages:
+    - { n: 13, title: Fewer bits, url: /12_mixed_precision, tease: "Half the memory, and where it goes wrong." }
+    - { n: 14, title: Memory and time, url: /13_memory_profiling, tease: "Where the gigabytes are, and the seconds." }
+    - { n: 15, title: torch.compile, url: /15_torch_compile, tease: "Read the whole recipe before you cook." }
+    - { n: 16, title: Your own operation, url: /14_cuda_extensions, tease: "When PyTorch does not have it." }
+- part: Louder
+  line: 4
+  pages:
+    - { n: 17, title: "Many cards, one model each", url: /16_multi_gpu, tease: "Four copies that agree after every step." }
+    - { n: 18, title: Too large for one card, url: /19_sharding, tease: "Four ways to cut a model." }
+    - { n: 19, title: Out of the notebook, url: /18_deployment, tease: "A file that runs where Python does not." }
+- part: Reference
+  line: 5
+  pages:
+    - { n: A, title: Inside PyTorch, url: /appendix_a_internals, tease: "What happens between x + y and the answer." }
+    - { n: B, title: Thirty traps, url: /appendix_b_pitfalls, tease: "Sorted by what you notice first." }
+    - { title: All labs, url: /labs }
+    - { title: Glossary, url: /glossary }
+    - { title: Sources & Further Reading, url: /sources }

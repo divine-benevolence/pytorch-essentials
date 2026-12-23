@@ -1,0 +1,130 @@
+torch-tensor: {"title": "torch.Tensor", "url": "https://docs.pytorch.org/docs/stable/tensors.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-views: {"title": "Tensor views", "url": "https://docs.pytorch.org/docs/stable/tensor_view.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-broadcast: {"title": "Broadcasting semantics", "url": "https://docs.pytorch.org/docs/stable/notes/broadcasting.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-types: {"title": "Tensor attributes: dtype, device, layout", "url": "https://docs.pytorch.org/docs/stable/tensor_attributes.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+einsum-docs: {"title": "torch.einsum", "url": "https://docs.pytorch.org/docs/stable/generated/torch.einsum.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-autograd: {"title": "torch.autograd", "url": "https://docs.pytorch.org/docs/stable/autograd.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-autograd-notes: {"title": "Autograd mechanics", "url": "https://docs.pytorch.org/docs/stable/notes/autograd.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-custom-fn: {"title": "Extending PyTorch", "url": "https://docs.pytorch.org/docs/stable/notes/extending.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-checkpoint: {"title": "torch.utils.checkpoint", "url": "https://docs.pytorch.org/docs/stable/checkpoint.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-func: {"title": "torch.func", "url": "https://docs.pytorch.org/docs/stable/func.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-module: {"title": "torch.nn", "url": "https://docs.pytorch.org/docs/stable/nn.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-module-notes: {"title": "Modules", "url": "https://docs.pytorch.org/docs/stable/notes/modules.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-serialization: {"title": "Serialization semantics", "url": "https://docs.pytorch.org/docs/stable/notes/serialization.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-safe-load: {"title": "torch.load and weights_only", "url": "https://docs.pytorch.org/docs/stable/generated/torch.load.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-data: {"title": "torch.utils.data", "url": "https://docs.pytorch.org/docs/stable/data.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-pinned: {"title": "CUDA semantics: pinned memory", "url": "https://docs.pytorch.org/docs/stable/notes/cuda.html#use-pinned-memory-buffers", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-optim: {"title": "torch.optim", "url": "https://docs.pytorch.org/docs/stable/optim.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+muon-docs: {"title": "torch.optim.Muon", "url": "https://docs.pytorch.org/docs/stable/generated/torch.optim.Muon.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-amp-recipes: {"title": "Automatic mixed precision examples", "url": "https://docs.pytorch.org/docs/stable/notes/amp_examples.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-losses: {"title": "Loss functions", "url": "https://docs.pytorch.org/docs/stable/nn.html#loss-functions", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-ce: {"title": "CrossEntropyLoss", "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.CrossEntropyLoss.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-repro: {"title": "Reproducibility", "url": "https://docs.pytorch.org/docs/stable/notes/randomness.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-anomaly: {"title": "detect_anomaly", "url": "https://docs.pytorch.org/docs/stable/autograd.html#anomaly-detection", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-faq: {"title": "Frequently asked questions", "url": "https://docs.pytorch.org/docs/stable/notes/faq.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-debugger: {"title": "torch.utils.data: multi-process loading", "url": "https://docs.pytorch.org/docs/stable/data.html#multi-process-data-loading", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-conv: {"title": "Conv2d", "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.Conv2d.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-lstm: {"title": "LSTM", "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.LSTM.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-sdpa: {"title": "scaled_dot_product_attention", "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.functional.scaled_dot_product_attention.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-flex: {"title": "flex_attention", "url": "https://docs.pytorch.org/docs/stable/nn.attention.flex_attention.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-parametrize: {"title": "torch.nn.utils.parametrize", "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.utils.parametrize.register_parametrization.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-amp: {"title": "torch.amp", "url": "https://docs.pytorch.org/docs/stable/amp.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-tf32: {"title": "set_float32_matmul_precision", "url": "https://docs.pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-numerics: {"title": "Numerical accuracy", "url": "https://docs.pytorch.org/docs/stable/notes/numerical_accuracy.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-cuda-notes: {"title": "CUDA semantics", "url": "https://docs.pytorch.org/docs/stable/notes/cuda.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-memviz: {"title": "Understanding CUDA memory usage", "url": "https://docs.pytorch.org/docs/stable/torch_cuda_memory.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-profiler: {"title": "torch.profiler", "url": "https://docs.pytorch.org/docs/stable/profiler.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-compile: {"title": "torch.compiler", "url": "https://docs.pytorch.org/docs/stable/torch.compiler.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-compile-trouble: {"title": "torch.compile troubleshooting", "url": "https://docs.pytorch.org/docs/stable/torch.compiler_troubleshooting.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-cond: {"title": "Control flow: torch.cond", "url": "https://docs.pytorch.org/docs/stable/cond.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-cpp-ext: {"title": "torch.utils.cpp_extension", "url": "https://docs.pytorch.org/docs/stable/cpp_extension.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-ddp: {"title": "DistributedDataParallel", "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.parallel.DistributedDataParallel.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-ddp-notes: {"title": "Distributed data parallel: design notes", "url": "https://docs.pytorch.org/docs/stable/notes/ddp.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torchrun: {"title": "torchrun", "url": "https://docs.pytorch.org/docs/stable/elastic/run.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-dist: {"title": "torch.distributed", "url": "https://docs.pytorch.org/docs/stable/distributed.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-fsdp2: {"title": "fully_shard (FSDP2)", "url": "https://docs.pytorch.org/docs/stable/distributed.fsdp.fully_shard.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-tp: {"title": "Tensor parallelism", "url": "https://docs.pytorch.org/docs/stable/distributed.tensor.parallel.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-pp: {"title": "Pipeline parallelism", "url": "https://docs.pytorch.org/docs/stable/distributed.pipelining.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-dcp: {"title": "Distributed checkpoint", "url": "https://docs.pytorch.org/docs/stable/distributed.checkpoint.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-export: {"title": "torch.export", "url": "https://docs.pytorch.org/docs/stable/export.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+onnx-export: {"title": "torch.onnx", "url": "https://docs.pytorch.org/docs/stable/onnx.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+aoti: {"title": "AOTInductor", "url": "https://docs.pytorch.org/docs/stable/torch.compiler_aot_inductor.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-dispatch: {"title": "torch.library", "url": "https://docs.pytorch.org/docs/stable/library.html", "by": "PyTorch", "kind": "PyTorch documentation"}
+torch-216: {"title": "PyTorch 2.16.0 on PyPI", "url": "https://pypi.org/project/torch/2.16.0/", "by": "PyTorch", "year": 2026, "kind": "PyTorch documentation", "note": "The version that printed the outputs in this guide."}
+torch-notes: {"title": "Release notes of PyTorch", "url": "https://github.com/pytorch/pytorch/releases", "by": "PyTorch", "kind": "PyTorch documentation", "note": "What was added and removed, version by version."}
+torch-data-tutorial: {"title": "Datasets and data loaders", "url": "https://docs.pytorch.org/tutorials/beginner/basics/data_tutorial.html", "by": "PyTorch", "kind": "PyTorch tutorials and articles"}
+torch-transfer: {"title": "Transfer learning for computer vision", "url": "https://docs.pytorch.org/tutorials/beginner/transfer_learning_tutorial.html", "by": "PyTorch", "kind": "PyTorch tutorials and articles"}
+torch-tuning: {"title": "Performance tuning guide", "url": "https://docs.pytorch.org/tutorials/recipes/recipes/tuning_guide.html", "by": "PyTorch", "kind": "PyTorch tutorials and articles"}
+torch-regional: {"title": "Regional compilation", "url": "https://docs.pytorch.org/tutorials/recipes/regional_compilation.html", "by": "PyTorch", "kind": "PyTorch tutorials and articles"}
+torch-custom-op: {"title": "Custom operators", "url": "https://docs.pytorch.org/tutorials/advanced/custom_ops_landing_page.html", "by": "PyTorch", "kind": "PyTorch tutorials and articles"}
+autodiff-survey: {"title": "Automatic differentiation in machine learning: a survey", "url": "https://arxiv.org/abs/1502.05767", "by": "Baydin and others", "year": 2015, "kind": "Papers"}
+kaiming: {"title": "Delving deep into rectifiers", "url": "https://arxiv.org/abs/1502.01852", "by": "He and others", "year": 2015, "kind": "Papers", "note": "The start values for relu."}
+batchnorm: {"title": "Batch normalization", "url": "https://arxiv.org/abs/1502.03167", "by": "Ioffe and Szegedy", "year": 2015, "kind": "Papers"}
+dropout: {"title": "Dropout: a simple way to prevent neural networks from overfitting", "url": "https://jmlr.org/papers/v15/srivastava14a.html", "by": "Srivastava and others", "year": 2014, "kind": "Papers"}
+clip-paper: {"title": "On the difficulty of training recurrent neural networks", "url": "https://arxiv.org/abs/1211.5063", "by": "Pascanu, Mikolov, Bengio", "year": 2012, "kind": "Papers", "note": "Clipping the gradient, and why it vanishes."}
+early-stopping: {"title": "Deep Learning, chapter 7: regularization", "url": "https://www.deeplearningbook.org/contents/regularization.html", "by": "Goodfellow, Bengio, Courville", "year": 2016, "kind": "Papers"}
+focal: {"title": "Focal loss for dense object detection", "url": "https://arxiv.org/abs/1708.02002", "by": "Lin and others", "year": 2017, "kind": "Papers"}
+label-smoothing: {"title": "Rethinking the Inception architecture", "url": "https://arxiv.org/abs/1512.00567", "by": "Szegedy and others", "year": 2015, "kind": "Papers"}
+infonce: {"title": "Representation learning with contrastive predictive coding", "url": "https://arxiv.org/abs/1807.03748", "by": "van den Oord and others", "year": 2018, "kind": "Papers"}
+clip: {"title": "Learning transferable visual models from natural language supervision", "url": "https://arxiv.org/abs/2103.00020", "by": "Radford and others", "year": 2021, "kind": "Papers"}
+hinton-distill: {"title": "Distilling the knowledge in a neural network", "url": "https://arxiv.org/abs/1503.02531", "by": "Hinton, Vinyals, Dean", "year": 2015, "kind": "Papers"}
+adam: {"title": "Adam: a method for stochastic optimization", "url": "https://arxiv.org/abs/1412.6980", "by": "Kingma and Ba", "year": 2014, "kind": "Papers"}
+adamw: {"title": "Decoupled weight decay regularization", "url": "https://arxiv.org/abs/1711.05101", "by": "Loshchilov and Hutter", "year": 2017, "kind": "Papers"}
+adafactor: {"title": "Adafactor", "url": "https://arxiv.org/abs/1804.04235", "by": "Shazeer and Stern", "year": 2018, "kind": "Papers"}
+warmup: {"title": "Accurate, large minibatch SGD", "url": "https://arxiv.org/abs/1706.02677", "by": "Goyal and others", "year": 2017, "kind": "Papers", "note": "Warm-up, and the rate that follows the batch size."}
+sgdr: {"title": "SGDR: stochastic gradient descent with warm restarts", "url": "https://arxiv.org/abs/1608.03983", "by": "Loshchilov and Hutter", "year": 2016, "kind": "Papers"}
+sam: {"title": "Sharpness-aware minimization", "url": "https://arxiv.org/abs/2010.01412", "by": "Foret and others", "year": 2020, "kind": "Papers"}
+resnet: {"title": "Deep residual learning for image recognition", "url": "https://arxiv.org/abs/1512.03385", "by": "He and others", "year": 2015, "kind": "Papers"}
+convnext: {"title": "A ConvNet for the 2020s", "url": "https://arxiv.org/abs/2201.03545", "by": "Liu and others", "year": 2022, "kind": "Papers"}
+conv-guide: {"title": "A guide to convolution arithmetic for deep learning", "url": "https://arxiv.org/abs/1603.07285", "by": "Dumoulin and Visin", "year": 2016, "kind": "Papers"}
+lstm: {"title": "Long short-term memory", "url": "https://direct.mit.edu/neco/article/9/8/1735/6109/Long-Short-Term-Memory", "by": "Hochreiter and Schmidhuber", "year": 1997, "kind": "Papers"}
+gru: {"title": "Learning phrase representations using RNN encoder-decoder", "url": "https://arxiv.org/abs/1406.1078", "by": "Cho and others", "year": 2014, "kind": "Papers"}
+bptt: {"title": "Backpropagation through time: what it does and how to do it", "url": "https://ieeexplore.ieee.org/document/58337", "by": "Werbos", "year": 1990, "kind": "Papers"}
+mamba: {"title": "Mamba", "url": "https://arxiv.org/abs/2312.00752", "by": "Gu and Dao", "year": 2023, "kind": "Papers"}
+attention: {"title": "Attention is all you need", "url": "https://arxiv.org/abs/1706.03762", "by": "Vaswani and others", "year": 2017, "kind": "Papers"}
+rope: {"title": "RoFormer: rotary position embedding", "url": "https://arxiv.org/abs/2104.09864", "by": "Su and others", "year": 2021, "kind": "Papers"}
+prenorm: {"title": "On layer normalization in the transformer architecture", "url": "https://arxiv.org/abs/2002.04745", "by": "Xiong and others", "year": 2020, "kind": "Papers"}
+gqa: {"title": "GQA: training generalized multi-query transformers", "url": "https://arxiv.org/abs/2305.13245", "by": "Ainslie and others", "year": 2023, "kind": "Papers"}
+lora: {"title": "LoRA: low-rank adaptation of large language models", "url": "https://arxiv.org/abs/2106.09685", "by": "Hu and others", "year": 2021, "kind": "Papers"}
+ulmfit: {"title": "Universal language model fine-tuning", "url": "https://arxiv.org/abs/1801.06146", "by": "Howard and Ruder", "year": 2018, "kind": "Papers", "note": "Different rates for different layers."}
+mp-paper: {"title": "Mixed precision training", "url": "https://arxiv.org/abs/1710.03740", "by": "Micikevicius and others", "year": 2017, "kind": "Papers"}
+bf16: {"title": "A study of bfloat16 for deep learning training", "url": "https://arxiv.org/abs/1905.12322", "by": "Kalamkar and others", "year": 2019, "kind": "Papers"}
+chen-checkpoint: {"title": "Training deep nets with sublinear memory cost", "url": "https://arxiv.org/abs/1604.06174", "by": "Chen and others", "year": 2016, "kind": "Papers"}
+pt2-paper: {"title": "PyTorch 2: faster machine learning through dynamic Python bytecode transformation and graph compilation", "url": "https://dl.acm.org/doi/10.1145/3620665.3640366", "by": "Ansel and others, ASPLOS", "year": 2024, "kind": "Papers"}
+triton: {"title": "Triton: an intermediate language and compiler for tiled neural network computations", "url": "https://dl.acm.org/doi/10.1145/3315508.3329973", "by": "Tillet, Kung, Cox", "year": 2019, "kind": "Papers"}
+ddp-paper: {"title": "PyTorch Distributed: experiences on accelerating data parallel training", "url": "https://arxiv.org/abs/2006.15704", "by": "Li and others", "year": 2020, "kind": "Papers"}
+ring: {"title": "Bandwidth optimal all-reduce algorithms for clusters of workstations", "url": "https://doi.org/10.1016/j.jpdc.2008.09.002", "by": "Patarasuk and Yuan", "year": 2009, "kind": "Papers"}
+zero: {"title": "ZeRO: memory optimizations toward training trillion parameter models", "url": "https://arxiv.org/abs/1910.02054", "by": "Rajbhandari and others", "year": 2019, "kind": "Papers"}
+fsdp-paper: {"title": "PyTorch FSDP: experiences on scaling fully sharded data parallel", "url": "https://arxiv.org/abs/2304.11277", "by": "Zhao and others", "year": 2023, "kind": "Papers"}
+megatron: {"title": "Megatron-LM", "url": "https://arxiv.org/abs/1909.08053", "by": "Shoeybi and others", "year": 2019, "kind": "Papers"}
+gpipe: {"title": "GPipe", "url": "https://arxiv.org/abs/1811.06965", "by": "Huang and others", "year": 2018, "kind": "Papers"}
+llama3: {"title": "The Llama 3 herd of models", "url": "https://arxiv.org/abs/2407.21783", "by": "Llama team, Meta", "year": 2024, "kind": "Papers", "note": "The cuts used for 405 billion numbers."}
+deepseek-v3: {"title": "DeepSeek-V3 technical report", "url": "https://arxiv.org/abs/2412.19437", "by": "DeepSeek-AI", "year": 2024, "kind": "Papers"}
+recipe: {"title": "A recipe for training neural networks", "url": "https://karpathy.github.io/2019/04/25/recipe/", "by": "Andrej Karpathy", "year": 2019, "kind": "Guides by others", "note": "The order in which to look for bugs."}
+ezyang-internals: {"title": "PyTorch internals", "url": "https://blog.ezyang.com/2019/05/pytorch-internals/", "by": "Edward Z. Yang", "year": 2019, "kind": "Guides by others"}
+ezyang-dispatcher: {"title": "Let’s talk about the PyTorch dispatcher", "url": "https://blog.ezyang.com/2020/09/lets-talk-about-the-pytorch-dispatcher/", "by": "Edward Z. Yang", "year": 2020, "kind": "Guides by others"}
+ezyang-compile: {"title": "Ways to use torch.compile", "url": "https://blog.ezyang.com/2024/11/ways-to-use-torch-compile/", "by": "Edward Z. Yang", "year": 2024, "kind": "Guides by others"}
+howto-bugs: {"title": "How to train your deep neural network: common mistakes", "url": "https://cs231n.github.io/neural-networks-3/", "by": "CS231n, Stanford", "kind": "Guides by others"}
+colah-lstm: {"title": "Understanding LSTM networks", "url": "https://colah.github.io/posts/2015-08-Understanding-LSTMs/", "by": "Christopher Olah", "year": 2015, "kind": "Guides by others"}
+muon-blog: {"title": "Muon: an optimizer for hidden layers in neural networks", "url": "https://kellerjordan.github.io/posts/muon/", "by": "Keller Jordan", "year": 2024, "kind": "Guides by others"}
+torchdata-stateful: {"title": "torchdata: StatefulDataLoader", "url": "https://github.com/meta-pytorch/data", "by": "PyTorch", "kind": "Tools and formats"}
+torchvision-v2: {"title": "torchvision transforms v2", "url": "https://docs.pytorch.org/vision/stable/transforms.html", "by": "PyTorch", "kind": "Tools and formats"}
+torchvision-models: {"title": "torchvision models and weights", "url": "https://docs.pytorch.org/vision/stable/models.html", "by": "PyTorch", "kind": "Tools and formats"}
+webdataset: {"title": "WebDataset", "url": "https://github.com/webdataset/webdataset", "by": "Thomas Breuel and others", "kind": "Tools and formats"}
+nanogpt: {"title": "nanoGPT", "url": "https://github.com/karpathy/nanoGPT", "by": "Andrej Karpathy", "kind": "Tools and formats", "note": "A small, readable language model."}
+torchtitan: {"title": "torchtitan", "url": "https://github.com/pytorch/torchtitan", "by": "PyTorch", "kind": "Tools and formats"}
+torchao: {"title": "torchao", "url": "https://github.com/pytorch/ao", "by": "PyTorch", "kind": "Tools and formats"}
+executorch: {"title": "ExecuTorch", "url": "https://github.com/pytorch/executorch", "by": "PyTorch", "kind": "Tools and formats"}
+onnxruntime: {"title": "ONNX Runtime", "url": "https://onnxruntime.ai/docs/", "by": "Microsoft", "kind": "Tools and formats"}
+safetensors: {"title": "safetensors", "url": "https://github.com/huggingface/safetensors", "by": "Hugging Face", "kind": "Tools and formats"}
+torch-serve-limited: {"title": "TorchServe: no longer maintained", "url": "https://github.com/pytorch/serve", "by": "PyTorch", "kind": "Tools and formats", "note": "The notice at the top of the page."}
+pybind: {"title": "pybind11", "url": "https://pybind11.readthedocs.io/", "by": "Wenzel Jakob and others", "kind": "Tools and formats"}
+pytorch-src: {"title": "The source of PyTorch", "url": "https://github.com/pytorch/pytorch", "by": "PyTorch", "kind": "Tools and formats"}
+pytorch-ops: {"title": "native_functions.yaml", "url": "https://github.com/pytorch/pytorch/blob/main/aten/src/ATen/native/native_functions.yaml", "by": "PyTorch", "kind": "Tools and formats", "note": "The list of all operations."}
+nanobind: {"title": "nanobind", "url": "https://github.com/wjakob/nanobind", "by": "Wenzel Jakob", "kind": "Tools and formats"}
+tensor-puzzles: {"title": "Tensor Puzzles", "url": "https://github.com/srush/Tensor-Puzzles", "by": "Alexander Rush", "kind": "Tools and formats", "note": "Exercises on broadcasting. A good next step after chapter 1."}
+learn-pytorch: {"title": "Zero to Mastery: Learn PyTorch", "url": "https://github.com/mrdbourke/pytorch-deep-learning", "by": "Daniel Bourke", "kind": "Tools and formats", "note": "A longer course in notebooks."}
+dive: {"title": "Dive into Deep Learning", "url": "https://d2l.ai/", "by": "Zhang, Lipton, Li, Smola", "kind": "Tools and formats", "note": "A free book with PyTorch code."}
+fonts: {"title": "Jost, Newsreader, DM Mono", "url": "https://fonts.google.com/", "by": "Owen Earl; Production Type; Colophon Foundry", "kind": "Tools and formats"}
+jekyll: {"title": "Jekyll", "url": "https://jekyllrb.com/", "by": "The Jekyll contributors", "kind": "Tools and formats"}
+digits-data: {"title": "Optical recognition of handwritten digits", "url": "https://archive.ics.uci.edu/dataset/80/optical+recognition+of+handwritten+digits", "by": "Alpaydin and Kaynak, UCI", "year": 1998, "kind": "Data", "note": "The 1,797 pictures of this guide, as shipped with scikit-learn."}

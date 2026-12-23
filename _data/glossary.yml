@@ -1,0 +1,60 @@
+- {"t": "Tensor", "d": "Numbers in memory, together with a note that says how to read them: shape, strides, type.", "u": "/01_tensors", "a": ["tensors"]}
+- {"t": "Shape", "d": "How many numbers lie along each axis.", "u": "/01_tensors"}
+- {"t": "Strides", "d": "How many places in memory to jump for the next row, the next column.", "u": "/01_tensors"}
+- {"t": "View", "d": "Another tensor on the same memory. Writing into one changes the other.", "u": "/01_tensors"}
+- {"t": "Broadcasting", "d": "Stretching axes of length 1 so that two shapes fit, without copying.", "u": "/01_tensors"}
+- {"t": "dtype", "d": "How each number is written down, for example float32 with 4 bytes.", "u": "/01_tensors"}
+- {"t": "Autograd", "d": "The part of PyTorch that records what you compute and works out gradients from it.", "u": "/02_autograd"}
+- {"t": "Gradient", "d": "How much the loss would change if this number grew a little.", "u": "/02_autograd", "a": ["gradients"]}
+- {"t": "Leaf", "d": "A tensor that you made and did not compute. Only leaves get a .grad.", "u": "/02_autograd"}
+- {"t": "Module", "d": "A box of numbers with a way to use them. It knows all the boxes inside.", "u": "/03_nn_module", "a": ["modules"]}
+- {"t": "Parameter", "d": "A number that is learned.", "u": "/03_nn_module", "a": ["parameters"]}
+- {"t": "Buffer", "d": "Numbers that belong to a module and are not learned.", "u": "/03_nn_module", "a": ["buffers"]}
+- {"t": "Hook", "d": "A function that is called when a layer has done its work.", "u": "/03_nn_module", "a": ["hooks"]}
+- {"t": "State dict", "d": "A dictionary from the name of each weight to its numbers. What you save.", "u": "/03_nn_module", "a": ["state_dict"]}
+- {"t": "Dropout", "d": "Losing numbers at random while training, so that the net does not lean on a single one.", "u": "/03_nn_module"}
+- {"t": "BatchNorm", "d": "Bringing each channel of a batch to middle 0 and spread 1.", "u": "/08_cnns"}
+- {"t": "Batch", "d": "Several examples that go through the net together.", "u": "/04_data_loading", "a": ["batches"]}
+- {"t": "Augmentation", "d": "Changing pictures in ways that do not matter, so that the net learns that they do not.", "u": "/04_data_loading"}
+- {"t": "Overfitting", "d": "Learning the examples by heart. Training gets better, the test gets worse.", "u": "/05_training_loop"}
+- {"t": "Gradient accumulation", "d": "Playing back several small batches before one step.", "u": "/05_training_loop", "a": ["accumulation"]}
+- {"t": "Gradient clipping", "d": "Shortening a gradient that is too long.", "u": "/05_training_loop", "a": ["clipping"]}
+- {"t": "Loss", "d": "One number that says how wrong the answer was.", "u": "/07_loss_functions"}
+- {"t": "Logits", "d": "Raw scores, before a softmax turns them into chances.", "u": "/07_loss_functions"}
+- {"t": "Softmax", "d": "Turns scores into chances that are positive and add up to 1.", "u": "/07_loss_functions"}
+- {"t": "Cross-entropy", "d": "Minus the logarithm of the chance you gave to the right answer.", "u": "/07_loss_functions"}
+- {"t": "Distillation", "d": "Learning from the soft answers of another net.", "u": "/07_loss_functions"}
+- {"t": "Learning rate", "d": "How far to go in each step.", "u": "/06_optimizers_schedulers"}
+- {"t": "Momentum", "d": "Adding a share of the last step to this one.", "u": "/06_optimizers_schedulers"}
+- {"t": "Weight decay", "d": "Shrinking the weights a little in every step.", "u": "/06_optimizers_schedulers"}
+- {"t": "Seed", "d": "The number from which the dice begin. Same seed, same dice.", "u": "/17_debugging", "a": ["seeds"]}
+- {"t": "Convolution", "d": "A small pattern that is looked for at every place.", "u": "/08_cnns", "a": ["convolutions"]}
+- {"t": "Kernel", "d": "In a net for pictures: the small pattern of a convolution. On a card: a program that runs at thousands of places at once.", "u": "/08_cnns", "a": ["kernels"]}
+- {"t": "Receptive field", "d": "The part of the picture that one number has seen.", "u": "/08_cnns"}
+- {"t": "LSTM", "d": "A net that reads one item after the other and decides what to keep.", "u": "/09_rnns_lstms"}
+- {"t": "Attention", "d": "A search: every word asks all others, and mixes their answers.", "u": "/10_transformers"}
+- {"t": "Head", "d": "One of several searches that run side by side.", "u": "/10_transformers", "a": ["heads"]}
+- {"t": "RoPE", "d": "Telling a word its place by turning its numbers.", "u": "/10_transformers"}
+- {"t": "KV cache", "d": "The signs and contents of earlier words, kept so as not to compute them again.", "u": "/10_transformers"}
+- {"t": "LoRA", "d": "Learning two thin tables in place of changing one large one.", "u": "/11_transfer_learning"}
+- {"t": "Freezing", "d": "Leaving weights as they are while others learn.", "u": "/11_transfer_learning", "a": ["frozen", "freeze"]}
+- {"t": "autocast", "d": "Lets heavy operations run in 16 bits and careful ones in 32.", "u": "/12_mixed_precision"}
+- {"t": "bfloat16", "d": "16 bits with the range of float32 and two to three good digits.", "u": "/12_mixed_precision"}
+- {"t": "Checkpointing", "d": "Keeping only some results and computing the others again on the way back.", "u": "/13_memory_profiling"}
+- {"t": "Profiler", "d": "A tool that writes down what ran when, and for how long.", "u": "/13_memory_profiling"}
+- {"t": "Fusion", "d": "Joining several operations into one walk through the memory.", "u": "/15_torch_compile"}
+- {"t": "Graph break", "d": "A place where the compiler has to stop recording because it needs a real number.", "u": "/15_torch_compile", "a": ["graph breaks"]}
+- {"t": "Guard", "d": "A condition under which a compiled version may be used again.", "u": "/15_torch_compile", "a": ["guards"]}
+- {"t": "Dispatcher", "d": "The table that decides who does the work when you call an operation.", "u": "/14_cuda_extensions"}
+- {"t": "Triton", "d": "Python that describes a program for a graphics card, tile by tile.", "u": "/14_cuda_extensions"}
+- {"t": "DDP", "d": "Every card has the whole model and a part of the batch. They average their gradients.", "u": "/16_multi_gpu"}
+- {"t": "all_reduce", "d": "Everyone gets the sum of what everyone has.", "u": "/16_multi_gpu"}
+- {"t": "Rank", "d": "The number of a process among all that work together.", "u": "/16_multi_gpu"}
+- {"t": "FSDP", "d": "Every card keeps a piece of each table and collects the rest just before it is needed.", "u": "/19_sharding"}
+- {"t": "DTensor", "d": "A tensor in pieces on several cards that knows its full shape.", "u": "/19_sharding"}
+- {"t": "Pipeline parallel", "d": "Each card has some of the layers and hands its results on.", "u": "/19_sharding", "a": ["pipeline"]}
+- {"t": "Tensor parallel", "d": "Each card computes with its own part of every table.", "u": "/19_sharding"}
+- {"t": "Mesh", "d": "Cards arranged in rows and columns, with one way of cutting along each.", "u": "/19_sharding"}
+- {"t": "Export", "d": "Writing a net down as a plain list of operations.", "u": "/18_deployment"}
+- {"t": "ONNX", "d": "A format for nets that many programs can read.", "u": "/18_deployment"}
+- {"t": "Storage", "d": "The block of bytes that one or more tensors look into.", "u": "/appendix_a_internals"}

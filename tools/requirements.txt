@@ -1,0 +1,7 @@
+torch==2.16.0
+scikit-learn
+numpy
+onnx
+onnxruntime
+onnxscript
+ninja

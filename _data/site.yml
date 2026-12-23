@@ -1,0 +1,14 @@
+short: PyTorch
+brand: PyTorch Essentials
+key: pt
+default_theme: day
+themes: [[day, Paper sleeve], [sepia, Sepia], [night, Night], [signature, Walkman], [blueprint, Blueprint], [phosphor, Phosphor], [amber, Amber], [neon, Neon]]
+fonts: "https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=DM+Mono:wght@400;500&display=swap"
+prose_a: Newsreader
+prose_b: Jost
+prev: Rewind
+next: Next track
+ten_title: Told to a ten-year-old
+search_hint: "Search: view, zero_grad, nan, checkpoint, FSDP…"
+glossary_url: /glossary
+colophon: "Set in Jost and Newsreader. Every example with an output below it was run on PyTorch 2.16.0 on an ordinary processor, without a graphics card."
