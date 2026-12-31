@@ -96,6 +96,8 @@ all_to_all     [0, 10, 20, 30] [1, 11, 21, 31] [2, 12, 22, 32] [3, 13, 23, 33]
 
 `all_reduce` is a `reduce_scatter` followed by an `all_gather`. Remember this. In the next chapter somebody puts something in between.
 
+<details class="walk" id="walk-allreduce" data-walk="train/allreduce"><summary>Ring all-reduce: everyone gets the sum, nobody waits for a leader</summary></details>
+
 ## What it brings
 
 <div class="lab" data-lab="speedup"></div>

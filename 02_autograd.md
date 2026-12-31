@@ -82,6 +82,10 @@ tensor(13.)
 
 This is right and useful, and it is also the reason why every training loop has a line that sets the gradients to nothing. Leave it out and you steer with the sum of all past rounds. [Chapter 5](05_training_loop.md) shows how that ends.
 
+<details class="walk" id="walk-backprop" data-walk="train/backprop"><summary>Backpropagation through two layers, number by number</summary></details>
+
+<details class="walk" id="walk-autodiff" data-walk="sys/autodiff"><summary>Forward and reverse mode: two ways through the same graph</summary></details>
+
 ## When not to record
 
 A record costs memory: to play back a multiplication, you need the numbers that were multiplied. So switch it off when you only want answers.

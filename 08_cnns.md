@@ -42,6 +42,8 @@ linear    66560 for the same output
 
 The size of the output: `(size + 2 · padding − kernel) / stride + 1`, rounded down. You will need it for ever.
 
+<details class="walk" id="walk-conv2d" data-walk="vision/conv2d"><summary>Convolution: one small window, moved over the image</summary></details>
+
 ## A net for digits
 
 ```python
@@ -133,6 +135,8 @@ print(n(nn.Conv2d(256, 256, 3, padding=1, groups=256)) + n(nn.Conv2d(256, 256, 1
 ```
 
 A ninth of the numbers, for nearly the same quality. Nets for phones are built from this, and ConvNeXt uses it with windows of 7 by 7.
+
+<details class="walk" id="walk-dwsep" data-walk="net/dwsep"><summary>Depthwise-separable convolution: filter first, mix afterwards</summary></details>
 
 ## In practice
 

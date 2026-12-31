@@ -47,6 +47,8 @@ tensor([0.7000, 0.7000]) tensor([0.7000, 0.7000])
 
 One slope is 200 times steeper than the other, and both weights have moved by 0.3, three steps of 0.1. That is what dividing does. The learning rate of Adam is therefore easy to read: it is roughly the size of a step.
 
+<details class="walk" id="walk-adamw" data-walk="train/adamw"><summary>AdamW: two running averages for every weight</summary></details>
+
 ## Which one
 
 | | Memory for each weight | Reach for it when |
@@ -119,6 +121,8 @@ for step in range(1000):
 ```
 
 Call `sched.step()` after `opt.step()`, and decide if you count batches or rounds. A scheduler that expects 1,000 steps and is called once per round will never leave the warm-up.
+
+<details class="walk" id="walk-lrsched" data-walk="train/lrsched"><summary>Learning-rate schedule: warm up, then decay</summary></details>
 
 ## Finding the number
 

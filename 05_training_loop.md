@@ -100,6 +100,8 @@ True
 
 This is **gradient accumulation**. Leave out the `/ 4` and you have a step four times as large.
 
+<details class="walk" id="walk-accum" data-walk="train/accum"><summary>Gradient accumulation and clipping: a large batch in small pieces</summary></details>
+
 ## One bad batch
 
 Now and then a batch gives a huge gradient, and one step throws away an hour of learning. So limit the length of the gradient before you adjust:

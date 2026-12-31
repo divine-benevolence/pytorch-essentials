@@ -142,6 +142,8 @@ True
 
 For language models use the `peft` library. It does the same, and handles saving, merging and models in 4 bits.
 
+<details class="walk" id="walk-lora" data-walk="kd/lora"><summary>LoRA: train a thin correction beside a frozen weight</summary></details>
+
 ## Where to find them
 
 `torchvision.models` has pictures, with weights that know how they want their input: `weights.transforms()`. Use exactly that, or everything is slightly off and nobody says so. `timm` has over a thousand more. For language, `transformers` with `from_pretrained`. What to choose, and what the sizes mean, is in the [models guide](https://divine-benevolence.github.io/models/).

@@ -57,6 +57,8 @@ A tensor that is cut up like this is a **DTensor**. It knows its full shape and 
 
 You will also find the older `FullyShardedDataParallel`. Use `fully_shard` in new code: it keeps the names of the weights, and mixes with everything below.
 
+<details class="walk" id="walk-zero" data-walk="train/zero"><summary>ZeRO and FSDP: each GPU keeps a part of the training state</summary></details>
+
 ## Cut the tables
 
 With **tensor parallel** nobody ever has the whole table. The first of two layers is cut by columns, so each card computes a part of the results. The second is cut by rows and takes exactly these parts. They have to talk only once, at the end.
@@ -87,6 +89,8 @@ same answer: True
 ```
 
 This happens in every layer, so the cards have to be close, with fast lines between them. In practice: inside one machine.
+
+<details class="walk" id="walk-tensorpar" data-walk="train/tensorpar"><summary>Tensor parallelism: cut the matrix, not the batch</summary></details>
 
 ## Cut by layers
 
@@ -121,6 +125,8 @@ in the pipeline 2.3364, alone 2.3364
 ```
 
 Only the results of one layer travel, and only to the neighbour. That is little, so the cards may be in different machines.
+
+<details class="walk" id="walk-pipeline" data-walk="train/pipeline"><summary>Pipeline parallelism: an assembly line for layers</summary></details>
 
 ## All at once
 

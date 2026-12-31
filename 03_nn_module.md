@@ -78,6 +78,8 @@ True
 False
 ```
 
+<details class="walk" id="walk-norm" data-walk="lm/norm"><summary>LayerNorm, RMSNorm and BatchNorm: over which numbers is the mean taken?</summary></details>
+
 ## Practice and exam
 
 Two kinds of layers behave differently while learning. **Dropout** loses numbers at random, so that the net does not lean on a single one. **BatchNorm** uses the average of the batch at hand, and in the exam an average it has remembered.

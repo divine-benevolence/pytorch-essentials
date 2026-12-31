@@ -118,6 +118,8 @@ tensor(1.3333)
 
 Nothing is wrong, says the computer. The loss is not zero, says the number. When a loss does not want to go down, print the shapes of both sides first.
 
+<details class="walk" id="walk-strides" data-walk="sys/strides"><summary>Strides and broadcasting: a tensor is a list and a rule</summary></details>
+
 ## Changing the shape
 
 | You want | Write |

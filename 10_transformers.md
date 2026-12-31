@@ -46,6 +46,8 @@ True
 
 `F.scaled_dot_product_attention` does the same with less memory and picks the fastest method for your card. Never write the four lines yourself in real code. For masks that depend on the content there is `flex_attention`, which builds a fast version out of a small function of yours.
 
+<details class="walk" id="walk-attention" data-walk="lm/attention"><summary>Scaled dot-product attention with a causal mask</summary></details>
+
 ## A transformer in fifty lines
 
 ```python
@@ -136,6 +138,8 @@ True False
 
 The second one has the right shape and is wrong.
 
+<details class="walk" id="walk-mha" data-walk="lm/mha"><summary>Multi-head attention: split, attend, join</summary></details>
+
 ## Where is a word?
 
 Attention does not know about order. A sentence is a bag of words to it. In our net a learned table gives each place its own numbers. Most language models of today rotate the questions and signs by an angle that depends on the place (**RoPE**). Then only the distance between two words counts:
@@ -159,6 +163,8 @@ for a, b in ((3, 1), (103, 101), (3, 2)):
 3 2 1.5157
 ```
 
+<details class="walk" id="walk-rope" data-walk="lm/rope"><summary>Rotary position embedding: turn queries and keys by their position</summary></details>
+
 ## Writing without starting over
 
 When a model writes, everything before the new word is already computed. Keep the signs and contents of the old words, the **KV cache**, and compute only one row.
@@ -166,6 +172,8 @@ When a model writes, everything before the new word is already computed. Keep th
 <div class="lab" data-lab="kv"></div>
 
 Reserve the memory for it in advance and fill it in place, `k[:, :, pos] = new`. Then the shapes never change and `torch.compile` has an easy time. What this costs in a large model, and how to share it between users, is the subject of the [inference guide](https://divine-benevolence.github.io/inference/).
+
+<details class="walk" id="walk-kvcache" data-walk="lm/kvcache"><summary>KV cache: do not compute the past again</summary></details>
 
 ## What is in the box
 

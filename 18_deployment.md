@@ -86,6 +86,10 @@ For answering you can store the weights with 8 or 4 bits. In PyTorch this is don
 
 `torch.ao.quantization`, which you find in older tutorials, is being retired. What is lost, and how to check it, takes a [guide of its own](https://divine-benevolence.github.io/quantization/).
 
+<details class="walk" id="walk-minmax" data-walk="calib/minmax"><summary>Min–max, per tensor: a conv weight from float32 to int8</summary></details>
+
+<details class="walk" id="walk-dynamic" data-walk="calib/dynamic"><summary>Dynamic quantization: the scale is measured while the model runs</summary></details>
+
 ## Before it goes out
 
 1. `net.eval()`. The number one reason for *it was better in the notebook*.

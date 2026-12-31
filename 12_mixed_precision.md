@@ -106,6 +106,8 @@ print(scaler.get_scale())
 
 The most common mistake here is to clip before `unscale_`. Then you cut a gradient that is 65,536 times too long, and what is left is nothing.
 
+<details class="walk" id="walk-amp" data-walk="qat/amp"><summary>Automatic mixed precision: scale the loss so that small gradients survive</summary></details>
+
 ## Two more switches
 
 `torch.set_float32_matmul_precision("high")` lets a card multiply 32-bit tables with fewer digits inside. One line at the top of your program, often a good gain, and rarely a problem.

@@ -74,6 +74,8 @@ For numbers you can square the distance, take it as it is, or do both: square it
 
 The squared loss aims for the average, the absolute one for the middle. That is a real choice, and it depends on whether your outliers are mistakes or the thing you care about.
 
+<details class="walk" id="walk-lmloss" data-walk="lm/lmloss"><summary>The language-model loss: how surprised was the model?</summary></details>
+
 ## Some examples count more, some not at all
 
 ```python
@@ -121,6 +123,8 @@ tensor(0.3848)
 
 This is the loss of CLIP, in three lines. More partners in a batch make the question harder and the net better, which is why these batches are huge.
 
+<details class="walk" id="walk-contrastive" data-walk="lm/contrastive"><summary>CLIP: match pictures and sentences in one table</summary></details>
+
 ## Learning from another net
 
 A large net does not only know that this is a 7. It also thinks that it looks a bit like a 1. Learning from such soft answers is called **distillation**. `kl_div` measures how far two lists of chances are apart, and it has the strangest signature in the library: the student comes first, as logarithms.
@@ -139,6 +143,8 @@ tensor(True)
 ```
 
 `batchmean` is right, the default `mean` divides by the number of classes too. That is an old decision that cannot be changed any more.
+
+<details class="walk" id="walk-kdlogit" data-walk="kd/kdlogit"><summary>Logit distillation: learn from the teacher’s doubts</summary></details>
 
 ## Your own
 
